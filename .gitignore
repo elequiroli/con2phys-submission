@@ -1,0 +1,16 @@
+# Share only the code, the questionnaire and the README: ignore everything else
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/questionnaire_quiroli_submission_compressed.pdf
+!/code/
+
+# inside code/: only the final notebooks and the shared module
+/code/*
+!/code/common.py
+!/code/question*.ipynb
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
