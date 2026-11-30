@@ -18,7 +18,7 @@ The data and the generated outputs (figures, cached results, `answers_table.csv`
 
 - **Recording:** 0 s to the end of the LFP recording.
 - **Trials:** trials with missing values or out-of-order events are removed (`clean_trials`).
-- **Units:** mean rate ≥ 1 Hz and non-zero variance (Q4, Q5, Q10); ≥ 0.5 Hz in Q13/Q14; all units in Q1.
+- **Units:** mean rate ≥ 1 Hz and non-zero variance (Q4, Q5, Q10); ≥ 0.5 Hz in Q13/Q14; all units in Q1, Q11 and Q12.
 - **Statistics:** one value per mouse and group; mean with bootstrap 95% CI over mice (10,000 resamples);
   Friedman test across groups; paired Wilcoxon tests with Holm correction.
 - **Decision rule:** a group is chosen only if Friedman p < 0.05 and it differs from every other group after Holm
@@ -31,7 +31,7 @@ The data and the generated outputs (figures, cached results, `answers_table.csv`
 | 1 | Lowest firing rate | Spikes / recording duration | Area 2 |
 | 2 | Highest broadband LFP power (1–100 Hz) | Welch PSD integral | Area 3 |
 | 3 | Highest ripple density | Band-pass 50–240 Hz, Hilbert envelope, mean + 5 SD | No differences |
-| 4 | Strongest pairwise spike interactions (100 ms) | Mean within-area Pearson r | No differences (2 ≈ 3 > 1) |
+| 4 | Strongest pairwise spike interactions (100 ms) | Mean within-area Pearson \|r\| | No differences (2 ≈ 3 > 1) |
 | 5 | Strongest undirected functional connectivity | Mean cross-area Pearson r (+ noise-correlation control) | Area 1 – Area 2 |
 | 10 | Shortest intrinsic timescale | Autocorrelation decay, Murray et al. 2014 | Area 3 |
 | 11 | Most information about variable A | Peak decoding AUC above chance, matched neurons | No differences |
